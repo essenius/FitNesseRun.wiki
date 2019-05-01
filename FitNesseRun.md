@@ -1,4 +1,5 @@
 ##Common section
+
 Parameter	|Description
 ---|---
 Command	|*Call* if using a REST call to an existing FitNesse instance; *Execute* if running FitNesse in 'single shot' mode on the agent
@@ -8,11 +9,13 @@ Result Folder	|The folder where the output files will be placed
 Extra Parameters	|Extra variables to be passed to the FitNesse test/suite (format: name1=value1&name2=value2). This can be used to override the value of variables in FitNesse
 
 ##Call section (only used if Command is Call)
+
 Parameter	|Description
 ---|---
 Base URI	|The URI of the existing FitNesse instance used
 
 ##Execute section (only used if Command is Execute)
+
 Parameter	|Description
 ---|---
 Desired Port	|The port that the FitNesse to be executed should run on (will take the next free port if occupied)
