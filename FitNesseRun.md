@@ -14,7 +14,7 @@ Extra Parameters	|Extra variables to be passed to the FitNesse test/suite|
 
 Notes:
 * Command: `Call` if using a REST call to an existing FitNesse instance; `Execute` if running FitNesse in 'single shot' mode on the agent
-* extra parameters: format is `name1=value1&name2=value`. This can be used to override the value of variables in FitNesse
+* extra parameters: format is `name1=value1&name2=value2`. This can be used to override the value of variables in FitNesse
 
 ## Call section (only used if Command is `Call`)
 
