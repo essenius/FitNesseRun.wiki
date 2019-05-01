@@ -5,31 +5,31 @@ These are the parameters that you can configure for this task:
 
 Parameter	|Description|Default
 ---|---|---
-Command	|The mechanism to run the FitNesse test (Call/Execute)|Call
-Working Directory|The working directory of the FitNesseRun task|.
+Command	|The mechanism to run the FitNesse test (`Call`/`Execute`)|`Call`
+Working Directory|The working directory of the FitNesseRun task|`.`
 Test or Suite to run	|the test or suite page that the task needs to run|
-Result Folder	|The folder where the output files will be placed|.
-Include HTML|Whether to include a readable HTML result file|true
+Result Folder	|The folder where the output files will be placed|`.`
+Include HTML|Whether to include a readable HTML result file|`true`
 Extra Parameters	|Extra variables to be passed to the FitNesse test/suite|
 
 Notes:
-* Command: *Call* if using a REST call to an existing FitNesse instance; *Execute* if running FitNesse in 'single shot' mode on the agent
-* extra parameters: format is name1=value1&name2=value. This can be used to override the value of variables in FitNesse
+* Command: `Call` if using a REST call to an existing FitNesse instance; `Execute` if running FitNesse in 'single shot' mode on the agent
+* extra parameters: format is `name1=value1&name2=value`. This can be used to override the value of variables in FitNesse
 
-## Call section (only used if Command is Call)
-
-Parameter	|Description|Default
----|---|---
-Base URI	|The URI of the existing FitNesse instance used|http://localhost:8080
-
-## Execute section (only used if Command is Execute)
+## Call section (only used if Command is `Call`)
 
 Parameter	|Description|Default
 ---|---|---
-Desired Port	|The port that the FitNesse to be executed should run on|9123
-Data Folder	|The folder for the FitNesse data|.
-Fixture Folder	|The working directory of the FitNesse process, where it expects the fixtures|.
-Application Search Root	|The root folder where the task starts searching for FitNesse and FitSharp|.
+Base URI	|The URI of the existing FitNesse instance used|`http://localhost:8080`
+
+## Execute section (only used if Command is `Execute`)
+
+Parameter	|Description|Default
+---|---|---
+Desired Port	|The port that the FitNesse to be executed should run on|`9123`
+Data Folder	|The folder for the FitNesse data|`.`
+Fixture Folder	|The working directory of the FitNesse process, where it expects the fixtures|`.`
+Application Search Root	|The root folder where the task starts searching for FitNesse and FitSharp|`.`
 
 Notes:
 * Desired port:  Will take the next free port if occupied
