@@ -18,15 +18,20 @@ Notes:
 
 ## Call section (only used if Command is Call)
 
-Parameter	|Description
----|---
-Base URI	|The URI of the existing FitNesse instance used
+Parameter	|Description|Default
+---|---|---
+Base URI	|The URI of the existing FitNesse instance used|http://localhost:8080
 
 ## Execute section (only used if Command is Execute)
 
-Parameter	|Description
----|---
-Desired Port	|The port that the FitNesse to be executed should run on (will take the next free port if occupied)
-Data Folder	|The folder for the FitNesse data (i.e. parent of the FitNesseRoot folder)
-Fixture Folder	|The working directory of the FitNesse process, where it expects the fixtures
-Application Search Root	|The root folder where the task starts searching for FitNesse and FitSharp. It will take the first match it finds
+Parameter	|Description|Default
+---|---|---
+Desired Port	|The port that the FitNesse to be executed should run on|9123
+Data Folder	|The folder for the FitNesse data|.
+Fixture Folder	|The working directory of the FitNesse process, where it expects the fixtures|.
+Application Search Root	|The root folder where the task starts searching for FitNesse and FitSharp|.
+
+Notes:
+* Desired port:  Will take the next free port if occupied
+* Data Folder: where plugins.properties resides; the parent of FitNesseRoot.
+* Application Search Root: It will take the first match it finds
