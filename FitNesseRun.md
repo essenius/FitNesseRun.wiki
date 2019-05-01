@@ -33,5 +33,5 @@ Application Search Root	|The root folder where the task starts searching for Fit
 
 Notes:
 * Desired port:  Will take the next free port if occupied
-* Data Folder: where plugins.properties resides; the parent of FitNesseRoot.
-* Application Search Root: It will take the first match it finds
+* Data Folder: where `plugins.properties` resides; the parent of `FitNesseRoot`.
+* Application Search Root: will take the first match it finds.
