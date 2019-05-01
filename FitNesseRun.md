@@ -7,7 +7,7 @@ Parameter	|Description|Default
 ---|---|---
 Command	|The mechanism to run the FitNesse test (`Call`/`Execute`)|`Call`
 Working Directory|The working directory of the FitNesseRun task|`.`
-Test or Suite to run	|the test or suite page that the task needs to run|
+Test or Suite to run	|the [test or suite page ](https://github.com/essenius/FitNesseRun/wiki/Test-Specification) that the task needs to run|
 Result Folder	|The folder where the output files will be placed|`.`
 Include HTML|Whether to include a readable HTML result file|`true`
 Extra Parameters	|Extra variables to be passed to the FitNesse test/suite|
