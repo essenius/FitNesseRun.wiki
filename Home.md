@@ -28,7 +28,7 @@ Unblock Ports	|Open firewall for incoming traffic on the FitNesse/FitSharp ports
 Section	|Parameter	|Description
 ---|---|---
 Common	|Command	|Call if using a REST call to an existing FitNesse instance; Execute if running FitNesse in 'single shot' mode on the agent
-	|Working DirectoryThe working directory of the FitNesseRun task. Default is '.'
+	|Working Directory|The working directory of the FitNesseRun task. Default is '.'
 	|Test or Suite to run	|the test or suite page that the task needs to run
 	|Result Folder	|The folder where the output files will be placed
 	|Extra Parameters	|Extra variables to be passed to the FitNesse test/suite (format: name1=value1&name2=value2). This can be used to override the value of variables in FitNesse
