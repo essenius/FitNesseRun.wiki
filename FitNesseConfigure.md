@@ -3,7 +3,7 @@ The table below shows the available parameters.
 
 Parameter	| Description	| Default
 ---|---|---
-Package Folder	|The folder that contains additional NuGet packages to be installed|.
+Package Folder	|The folder containing additional NuGet packages to be installed|.
 Target Folder	|Data folder for FitNesse, where wiki and fixture folders are created|.
 Desired port	|Port to run the FitNesse instance on|9123
 SLIM Port	|First port to run the SLIM server on|9085
