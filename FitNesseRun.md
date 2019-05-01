@@ -1,3 +1,6 @@
+The FitNesseRun task allows you to run a FitNesse test or suite on an existing FitNesse installation, or by executing a local instance of FitNesse on the agent. The result is transformed into an NUnit 3 file that can be published to Azure DevOps via a Publish Test Results task. With this task, you can execute a FitNesse test suite as part of your build or automated deployment scenario. 
+
+These are the parameters that you can configure for this task:
 ## Common section
 
 Parameter	|Description
