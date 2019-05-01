@@ -1,4 +1,4 @@
-##Common section
+## Common section
 
 Parameter	|Description
 ---|---
@@ -8,13 +8,13 @@ Test or Suite to run	|the test or suite page that the task needs to run
 Result Folder	|The folder where the output files will be placed
 Extra Parameters	|Extra variables to be passed to the FitNesse test/suite (format: name1=value1&name2=value2). This can be used to override the value of variables in FitNesse
 
-##Call section (only used if Command is Call)
+## Call section (only used if Command is Call)
 
 Parameter	|Description
 ---|---
 Base URI	|The URI of the existing FitNesse instance used
 
-##Execute section (only used if Command is Execute)
+## Execute section (only used if Command is Execute)
 
 Parameter	|Description
 ---|---
