@@ -1,0 +1,1 @@
+When the FitNesseRun task runs an Execute job, expects all fixtures and test pages to be present in the Data folder. It also expects to find FitNesse itself somewhere in the folder tree (can also be the folder itself). 
