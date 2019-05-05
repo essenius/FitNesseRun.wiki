@@ -4,7 +4,7 @@ I also create functions for everything that you might want to mock during unit t
 
 `function RunningOnAgent() { return !!$Env:AGENT_WORKFOLDER }`
 
-Then the main part of the script becomes:
+Then the main part of the script becomes something like:
 
-`if (RunningOnAgent) { MainHelper } else { Exit-WithError -Message "Not running on an agent." }`
+`if (RunningOnAgent) { MainHelper } else { Exit-WithError -Message "Not on an agent." }`
 
