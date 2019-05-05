@@ -6,4 +6,6 @@ What I typically do for my projects:
 * Make universal packages for each fixture that you want to distribute separately. For isolation purposes, a good convention is to create folders for every fixture including their dependencies, so that different fixtures do not get dependency conflicts. Typically, I include these folders in the package so that the download task can simply use the current directory as the target directory.
 * Make universal packages for each test suite that you want to distribute separately. Make sure that your test pages refer to the fixtures in the right way - relative to the current directory, including the fixture's sub-folder name. 
 * Make universal packages for every plugin that you want to make available separately. Also include a partial plugins.properties file (naming convention: `plugins.properties.pluginname`, where `pluginname` is the name of the plugin) to activate the plugin.
-You can also choose to 
+
+You can also choose to combine fixtures and test pages if that is easier. The end goal is to have a structure like this:
+
