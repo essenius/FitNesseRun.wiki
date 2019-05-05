@@ -6,5 +6,5 @@ I also create functions for everything that you might want to mock during unit t
 
 Then the main part of the script becomes:
 
-`if (RunningOnAgent) { MainHelper } else { Exit-WithError -Message "Not running on an agent. Exiting." }`
+`if (RunningOnAgent) { MainHelper } else { Exit-WithError -Message "Not running on an agent." }`
 
