@@ -1,2 +1,2 @@
 A typical Azure Pipeline in execute mode would look like this:
-[](images/execute-definition.png)
+![](images/execute-defionition.png?v20190506)
