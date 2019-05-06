@@ -7,4 +7,4 @@ The tasks don’t take care of deploying FitNesse itself, the Wiki pages, or the
 
 There are [two versions of this task](Task-Versions): Stable (V0) and Development (V1); both should work reliably. 
 
-Some more details about the [source code structure](Source-Code-Folder-Structure) are available as well. 
+Some more details about the [source code structure](Source-Code-Folder-Structure) and the [scripting convention](PowerShell-script-conventions) are available as well. 
