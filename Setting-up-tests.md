@@ -13,7 +13,7 @@ You can also choose to combine fixtures and test pages if that is easier. The en
 
 Configuring it this way implies you need to set the path in your test pages as follows
 
-`!path "ExampleFixture\ExampleFixture.dll"
+`!path "ExampleFixture\ExampleFixture.dll"`
 
-|import|
-|ExampleFixture|`
+`|import|`
+`|ExampleFixture|`
