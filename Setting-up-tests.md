@@ -9,4 +9,4 @@ What I typically do for my projects:
 
 You can also choose to combine fixtures and test pages if that is easier. The end goal is to have a structure like this:
 
-![Folder structure before](images/folder-structure-before.png)
+![[images/folder-structure-before.png]]
