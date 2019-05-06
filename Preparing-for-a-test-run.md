@@ -24,3 +24,5 @@ If `pi.jar` is a classic plugin containing a class called `PiSymbolType` that yo
 ```
 SymbolTypes=PiSymbolType
 ```
+#Call
+In `Call` mode, `FitNesseRun` relies on an already running instance of FitNesse. How that instance is maintained varies per use case. For example, the fixtures and test pages can be deployed via an agent on the machine that runs FitNesse, or a remote copy facility can be used. 
