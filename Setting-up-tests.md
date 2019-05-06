@@ -10,3 +10,10 @@ What I typically do for my projects:
 You can also choose to combine fixtures and test pages if that is easier. The end goal is to have a structure like this before you run `FitNesseConfigure`(each color indicates a different package):
 
 ![](images/folder-structure-before.png?v20190506)
+
+Configuring it this way implies you need to set the path in your test pages as follows
+
+`!path "ExampleFixture\ExampleFixture.dll"
+
+|import|
+|ExampleFixture|`
