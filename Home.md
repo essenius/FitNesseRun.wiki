@@ -6,3 +6,5 @@ FitNesseRun is an Azure Pipelines task to enable integration of [FitNesse](http:
 The tasks don’t take care of deploying FitNesse itself, the Wiki pages, or the fixtures for FitNesse, so [you need to do that beforehand](Preparing-for-a-test-run).
 
 There are [two versions of this task](Task-Versions): Stable (V0) and Development (V1); both should work reliably. 
+
+Some more details about the [source code structure](Source-Code-Folder-Structure) are available as well. 
