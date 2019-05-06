@@ -3,5 +3,5 @@
 There is also a `Common` folder with modules that are used by both tasks. Azure DevOps tasks cannot look outside their own folder structure so need to contain all code, but I am also a believer in DRY (don't repeat yourself). Therefore I did not want to copy these over to each version of each task. The deployment (see `vss-extension.json`) will take care of copying over the contents of the `Common` folder to the task. This required the tasks to be aware whether they are run locally or on an agent. During local development, the tasks will use the versions in the source folder directly, and on the agent they will be assumed to be in the task folder. The content of `Common` has been very stable, so I have not seen the need yet to give that folder main versions too.
 
 In the main folder you will also see a file `PesterAndPackage.ps1`. This takes care of running all unit tests for the development version and creating a package if all unit tests pass and code coverage thresholds have passed. The only manual step left is uploading the package to the Marketplace. 
-<img src="/images/folder-structure-before.png"/>
+<img src="images/folder-structure-before.png"/>
   
