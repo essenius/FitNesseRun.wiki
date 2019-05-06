@@ -1,2 +1,2 @@
-A typical Azure Pipeline in execute mode would look like this:
+A typical Azure Pipeline in execute mode would look like below screenshot. It downloads FitNesse and FitSharp, the fixtures and test pages it needs. Then it calls a task to replace variable names by their values (used to e.g. parameterize URLs for different test environments). Next, it configures FitNesse using a FitNesseConfigure task, and then runs FitNesse on the build agent. Finally, it stores the test results in Azure DevOps. 
 ![](images/execute-definition.png?v20190506)
