@@ -1,5 +1,5 @@
 # Introduction to FitNesseRun
-FitNesseRun is an Azure Pipelines task to enable integration of [FitNesse](http://fitnesse.org) test runs in your pipelines. This extension contains two tasks: 
+FitNesseRun is an Azure Pipelines extension to enable integration of [FitNesse](http://fitnesse.org) test runs in your pipelines. It contains two tasks: 
 * [FitNesseConfigure](FitNesseConfigure) takes care of configuring FitNesse by generating the required configuration file based on parameters
 * [FitNesseRun](FitNesseRun) allows you to run a FitNesse test or suite on an existing FitNesse wiki (Call mode), or by executing an instance of FitNesse on the agent (Execute mode). The [Test Specification](Test-Specification) for both modes follows the standard FitNesse convention, with an extension to specify whether to run as a suite if required. The result is transformed into an NUnit 3 file, which can be published into Azure DevOps via a `Publish Test Results` task.
 
