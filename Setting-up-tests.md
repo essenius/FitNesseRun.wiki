@@ -8,7 +8,7 @@ What I typically do for my projects:
 * Make universal packages for every plugin that you want to make available separately. Also include a partial plugins.properties file (naming convention: `plugins.properties.pluginname`, where `pluginname` is the name of the plugin) to activate the plugin if required.
 * Download FitSharp via a NuGet download task
 
-You can also choose to combine fixtures and test pages if that is easier. The end goal is to have a structure like this before you run `FitNesseConfigure`(each color indicates a different package):
+You can also choose to combine fixtures and test pages in single packages if that is easier. The end goal is to have a structure like this before you run `FitNesseConfigure` (each color indicates a different package content):
 
 ![](images/folder-structure-before.png?v20190506)
 
