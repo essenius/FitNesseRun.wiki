@@ -19,7 +19,7 @@ Configuring it this way implies you need to set the path in your test suites as 
 |import|
 |ExampleFixture|
 ```
-`plugins.properties.pi` could contain:
+If `pi.jar` is a classic plugin containing a class called PiSymbolType that you want to expose, `plugins.properties.pi` should contain:
 ```
 SymbolTypes=PiSymbolType
 ```
