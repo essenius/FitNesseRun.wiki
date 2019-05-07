@@ -1,5 +1,5 @@
 Follow the standard PowerShell coding conventions, including use of verbs (check with Script Analyzer). Functions with scope beyond the current script use a dash between the verb and the rest of the name, internal functions don't. This convention is especially useful for modules as it allows for exporting everything with a dash in it. Capitalize function parameters, and use camelCase for local variables (even though PowerShell is not case sensitive).
-Use the PesterAndPackage script to create a new package. This script runs all unit tests and only proceeds with creating a new package if all tests pass and the coverage is sufficient.
+Run `PesterAndPackage.ps1 -NoPackage` script to run all unit tests and make sure it finishes successfully.
 
 To allow for high code coverage, as much functionality as possible is put in functions, and leave the main code as small as possible. It's a matter of identifying whether the code is run by Pester, and calling a function `InvokeMainTask` if not. This means that this `InvokeMainTask` call is the only statement that cannot be covered by Pester.
 
