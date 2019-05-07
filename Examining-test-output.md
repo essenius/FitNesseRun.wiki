@@ -1,6 +1,6 @@
 Test results will be published to Azure DevOps via the NUnit 3 format. The result always has one test suite and can have one or more test cases. Every test page in FitNesse translates to a test case. If everything passes, you will see something like this in the results:
 ![](images/test-results-all-passed.png)
-Click `Outcome` and then `Clear` to show all results instead of only the failed and aborted ones. You will then see the list of all tests that have ran. Select the suite entry to show some more details, and then select the Attachments tab, You should then see three files: `fitnesse.xml`, `DetailedResults.html` and `results_nunit.xml`.
+Click `Outcome` (where you see Aborted) and then `Clear` to show all results instead of only the failed and aborted ones. You will then see the list of all tests that have ran. Select the suite entry to show some more details, and then select the Attachments tab, You should then see three files: `fitnesse.xml`, `DetailedResults.html` and `results_nunit.xml`.
 ![](images/test-results-with-attachments.png)
 Select DetailedResults.html and then Download. The file will be downloaded to your standard Downloads folder. Then open it:
 ![](images/detailed-results.png)
