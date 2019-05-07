@@ -1,6 +1,6 @@
 `FitNesseRun` was written in Powershell and uses [Pester](https://github.com/pester/Pester) 4 as the unit testing framework. For the transformation of the FitNesse raw output to NUnit and HTML, XSLT is used.
 
-# PowerShell conventions
+## PowerShell conventions
 
 Follow the standard PowerShell coding conventions, including use of verbs (check with Script Analyzer). Functions with scope beyond the current script use a dash between the verb and the rest of the name, internal functions don't. This convention is especially useful for modules as it allows for exporting everything with a dash in it. Capitalize function parameters, and use camelCase for local variables (even though PowerShell is not case sensitive).
 
@@ -10,17 +10,17 @@ To allow for high code coverage, as much functionality as possible is put in fun
 
 Create functions for everything that you might want to mock during unit testing. That includes things like executing external code, or interaction with the file system or operating system. Make code self-describing as much as possible; favor clarity above cleverness and create functions that show their intent if it's not directly clear from the code, even if there is very little code in them. Functions should also not be larger than 30 lines and should not have a cyclomatic complexity of higher than 10. 
 
-# Preparing for pull requests
+## Preparing for pull requests
 
 In the main folder you will see the file `PesterAndPackage.ps1`. This takes care of running all unit tests for the development version and can also create a package if all unit tests pass and code coverage thresholds have passed. To prepare for pull requests, run this script with the `-noPackage` option and ensure it finishes successfully. 
 
 Only the extension author can upload a new version to the Marketplace. When the author prepares for uploading, the same process will be followed without `-noPackage` to create the VSIX package needed for the upload to Market Place. If any test fails or code coverage is not met, the pull request will be rejected.
 
-# XSLT Conventions
+## XSLT Conventions
 
 Make sure that all XSLT code is covered as well in Pester test cases. The test cases are recorded in xslTests.xml. Every test case contains the expected raw FitNesse input in <fitnesseInput> elements. Expected NUnit 3 output is captured in <expectedNUnit3Output> elements, and expected HTML output in <expectedDetails>.
 
-# Folder Structure
+## Folder Structure
 
  The `FitNesseRun` and `FitNesseConfigure` tasks each have their own folder in the source tree. In the folder, there are subfolders for each version, named after the task with a version appended to it (e.g. `FitNesseRunV0`). The `task.json` file will have a corresponding main version.
 
