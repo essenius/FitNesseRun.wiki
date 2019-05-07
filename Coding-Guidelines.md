@@ -1,0 +1,7 @@
+Follow the standard PowerShell coding conventions, including use of verbs (check with Script Analyzer). Functions with scope beyond the current script use a dash between the verb and the rest of the name, internal functions don't. This convention is especially useful for modules as it allows for exporting everything with a dash in it. Capitalize function parameters, and use camelCase for local variables (even though PowerShell is not case sensitive).
+Use the PesterAndPackage script to create a new package. This script runs all unit tests and only proceeds with creating a new package if all tests pass and the coverage is sufficient.
+
+To allow for high code coverage, as much functionality as possible is put in functions, and leave the main code as small as possible. It's a matter of identifying whether the code is run by Pester, and calling a function `InvokeMainTask` if not. This means that this `InvokeMainTask` call is the only statement that cannot be covered by Pester.
+
+Create functions for everything that you might want to mock during unit testing. That includes things like executing external code, or interaction with the file system or operating system. Make code self-describing as much as possible; favor clarity above cleverness and create functions that show their intent if it's not directly clear from the code, even if there is very little code in them. Functions should also not be larger than 30 lines and should not have a cyclomatic complexity of higher than 10. 
+
