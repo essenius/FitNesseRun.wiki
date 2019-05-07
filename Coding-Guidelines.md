@@ -10,15 +10,15 @@ To allow for high code coverage, as much functionality as possible is put in fun
 
 Create functions for everything that you might want to mock during unit testing. That includes things like executing external code, or interaction with the file system or operating system. Make code self-describing as much as possible; favor clarity above cleverness and create functions that show their intent if it's not directly clear from the code, even if there is very little code in them. Functions should also not be larger than 30 lines and should not have a cyclomatic complexity of higher than 10. 
 
+## XSLT Conventions
+
+Make sure that all XSLT code is covered as well in Pester test cases. The test cases are recorded in xslTests.xml. Every test case contains the expected raw FitNesse input in `<fitnesseInput>` elements. Expected NUnit 3 output is captured in `<expectedNUnit3Output>` elements, and expected HTML output in `<expectedDetails>`.
+
 ## Preparing for pull requests
 
 In the main folder you will see the file `PesterAndPackage.ps1`. This takes care of running all unit tests for the development version and can also create a package if all unit tests pass and code coverage thresholds have passed. To prepare for pull requests, run this script with the `-noPackage` option and ensure it finishes successfully. 
 
-Only the extension author can upload a new version to the Marketplace. When the author prepares for uploading, the same process will be followed without `-noPackage` to create the VSIX package needed for the upload to Market Place. If any test fails or code coverage is not met, the pull request will be rejected.
-
-## XSLT Conventions
-
-Make sure that all XSLT code is covered as well in Pester test cases. The test cases are recorded in xslTests.xml. Every test case contains the expected raw FitNesse input in `<fitnesseInput>` elements. Expected NUnit 3 output is captured in `<expectedNUnit3Output>` elements, and expected HTML output in `<expectedDetails>`.
+The extension author can upload a new version to the Marketplace, and will also use PesterAndPackage to create the VSIX package needed for the upload to Market Place. Only pull requests that pass visual inspection and static analysis, pass all tests and meet code coverage thresholds will be approved.
 
 ## Folder Structure
 
