@@ -18,7 +18,7 @@ Only the extension author can upload a new version to the Marketplace. When the 
 
 ## XSLT Conventions
 
-Make sure that all XSLT code is covered as well in Pester test cases. The test cases are recorded in xslTests.xml. Every test case contains the expected raw FitNesse input in <fitnesseInput> elements. Expected NUnit 3 output is captured in <expectedNUnit3Output> elements, and expected HTML output in <expectedDetails>.
+Make sure that all XSLT code is covered as well in Pester test cases. The test cases are recorded in xslTests.xml. Every test case contains the expected raw FitNesse input in `<fitnesseInput>` elements. Expected NUnit 3 output is captured in `<expectedNUnit3Output>` elements, and expected HTML output in `<expectedDetails>`.
 
 ## Folder Structure
 
