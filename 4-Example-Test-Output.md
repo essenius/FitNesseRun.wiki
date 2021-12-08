@@ -1,6 +1,7 @@
 Test results will be published to Azure Pipelines via the NUnit 3 format, which can be read by version 2 of the standard `Publish Test Result` task. Each test page translates to a `test-case` entity. A summary of the assertions per page is provided in the `failure/message` entity of the test-case. It will also be used if there are no failures, to make clear how many assertions there were on the page. It looks a bit strange to provide failure messages for passed tests, but this was the only way I could think of to pass on a page summary. The full test result HTML is incorporated in `test-run/test-suite/output` of the result file.
 
-The FitNesseRun task will fail if any of the tests fails. So, for the test results publication to work, make sure to enable `Continue on error` in the control options for `FitNesseRun`, or else the Publish Test Results task will not get executed. 
+The FitNesseRun task will fail if any of the tests fails. So, for the test results publication to work, make sure to enable `Continue on error` in the control options for `FitNesseRun`, or else the Publish Test Results task will not get executed. Additionally
+, set the parameter `Run this task` for `Publish Test Results` to `Even if a previous task has failed, unless the build was canceled`.
 
 The result always has one test suite and can have one or more test cases. Every test page in FitNesse translates to a test case. If everything passes, you will see something like this in the results:
 ![](images/test-results-all-passed.png)
