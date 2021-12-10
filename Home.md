@@ -8,3 +8,5 @@ The tasks don’t take care of deploying FitNesse itself, the Wiki pages, or the
 There are [two versions of this task](7-Task-Versions): Stable (V0) and Development (V1); both should work reliably. 
 
 If you are interested in contributing, have a look at the [coding guidelines](8-Coding-Guidelines). 
+
+[Acceptance Testing Wiki](https://github.com/essenius/AcceptanceTesting/wiki)
