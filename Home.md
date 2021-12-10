@@ -9,4 +9,4 @@ There are [two versions of this task](7-Task-Versions): Stable (V0) and Developm
 
 If you are interested in contributing, have a look at the [coding guidelines](8-Coding-Guidelines). 
 
-[Acceptance Testing Wiki](https://github.com/essenius/AcceptanceTesting/wiki)
+[Acceptance Testing Wiki](../../AcceptanceTesting/wiki)
